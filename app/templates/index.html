@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phishing Email Detector</title>
+</head>
+<body>
+    <h1>Phishing Email Detector</h1>
+    <form action="/predict" method="post">
+        <textarea name="email" rows="10" cols="50" placeholder="Paste your email here"></textarea><br><br>
+        <input type="submit" value="Predict">
+    </form>
+    {% if prediction %}
+    <h2>Prediction: {{ prediction }}</h2>
+    {% endif %}
+</body>
+</html>

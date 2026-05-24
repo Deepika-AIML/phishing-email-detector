@@ -1,0 +1,1 @@
+print("project folder setup is correct");
